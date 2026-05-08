@@ -1,0 +1,47 @@
+@import "tailwindcss";
+/* at top of your global css (e.g. index.css) */
+
+body {
+  font-family: "Poppins", sans-serif;
+}
+/* Sidebar scrollbar: hidden until scrolling */
+.sidebar-scrollbar {
+  scrollbar-width: thin;
+  scrollbar-color: #4b5563 transparent;
+}
+
+.sidebar-scrollbar::-webkit-scrollbar {
+  width: 6px;
+}
+
+.sidebar-scrollbar::-webkit-scrollbar-thumb {
+  background-color: #4b5563;
+  border-radius: 4px;
+  visibility: hidden;
+}
+
+.sidebar-scrollbar:hover::-webkit-scrollbar-thumb {
+  visibility: visible;
+}
+
+
+
+/* Shared input & select UI style */
+.input-ui {
+  @apply border border-[#BCE3E8] rounded-md
+         transition-colors duration-200
+         hover:border-[#0073E6]
+         focus:outline-none
+         focus:border-[#0073E6]
+         focus:ring-1 focus:ring-[#0073E6]/30;
+}
+
+
+
+.input {
+  width: 100%;
+  border: 1px solid #d6e4ff;
+  padding: 8px 12px;
+  border-radius: 2px;
+}
+
